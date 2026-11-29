@@ -14,8 +14,8 @@
 <section class="panel" id="store"><h2>Pengaturan toko</h2><div class="formgrid"><div class="field"><label>Nomor WhatsApp admin (format internasional)</label><input id="waNumber" placeholder="62812xxxxxxxx"></div><div class="field"><label>Label hero</label><input id="heroBadge" placeholder="TOP UP ROBLOX"></div><div class="field full"><label>Judul hero (HTML sederhana: gunakan teks biasa)</label><input id="heroTitle" placeholder="Top up Robux mulai Rp35.000"></div><div class="field full"><label>Deskripsi hero</label><textarea id="heroDesc"></textarea></div></div><button class="btn" id="saveStore">Simpan pengaturan toko</button></section>
 </div></main><div class="toast" id="toast"></div>
 <script>
-const SUPABASE_URL="GANTI_DENGAN_SUPABASE_PROJECT_URL";
-const SUPABASE_ANON_KEY="GANTI_DENGAN_SUPABASE_ANON_KEY";
+const SUPABASE_URL="https://wdctjazyxfzzzatywlqw.supabase.co";
+const SUPABASE_ANON_KEY="sb_publishable_712mTzLkyjk70lIZ3OcZIg_AiWbnI1w";
 const sb=window.supabase.createClient(SUPABASE_URL,SUPABASE_ANON_KEY);
 const $=s=>document.querySelector(s);let products=[],payments=[],settings={};
 function toast(t){$('#toast').textContent=t;$('#toast').classList.add('show');setTimeout(()=>$('#toast').classList.remove('show'),3000)}
